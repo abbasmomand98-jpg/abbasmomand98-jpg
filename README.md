@@ -23,6 +23,7 @@ Every day I pick **one real-world problem** people around me are actually facing
 
 | Project | What it solves | Live demo | Case study |
 |---|---|---|---|
+| [QarzaPak — Microfinance Loan Compare](https://github.com/abbasmomand98-jpg/qarzapak-loan-compare-planner) | Microfinance loan compare & repayment planner for Pakistan — the same Rs 100,000 costs Rs 118,807 at the cheapest lender and Rs 149,000 from an agent; flat-rate trap exposed, 0% Akhuwat/PM Youth options, advance-fee scam spotter; save Rs 30,193 on one loan | [Open demo](https://abbasmomand98-jpg.github.io/qarzapak-loan-compare-planner/) | Case study publishing today |
 | **[KhanaPak — Food Delivery Price Compare](https://github.com/abbasmomand98-jpg/khanapak-food-delivery-compare)** | Food delivery price compare & order tracker for Pakistan — the same biryani is Rs 549 on one app and Rs 380 on another; hidden delivery fees exposed, fog-delay order tracking, fake-kitchen spotter; save ~Rs 1,860 a month | [Open demo](https://abbasmomand98-jpg.github.io/khanapak-food-delivery-compare/) | [Behance](https://www.behance.net/gallery/259222655/KhanaPak-Food-Delivery-Price-Compare-%28UX-Concept%29)
 | **[FIRPak — Police FIR Tracker](https://github.com/abbasmomand98-jpg/firpak-fir-tracker)** | Police FIR tracker & complaint helper — track your FIR by number, find your thana, file a complaint, know your rights (FIR filing is free, Section 154 CrPC). | [Open demo](https://abbasmomand98-jpg.github.io/firpak-fir-tracker/) | [Behance](https://www.behance.net/gallery/259185133/FIRPak-Police-FIR-Tracker-(UX-Concept)) |
 | **[DhundPak — Fog Alerts & Safe Travel Planner](https://github.com/abbasmomand98-jpg/dhundpak-fog-travel-safety)** | Fog alerts & safe travel planner for Punjab — live visibility board, trip planner with GO / DELAY verdicts, motorway closures and fog-driving safety guidance; Lahore at 80 m visibility, do not travel | [Open demo](https://abbasmomand98-jpg.github.io/dhundpak-fog-travel-safety/) | https://www.behance.net/gallery/259150835/DhundPak-Fog-Alerts-Safe-Travel-(UX-Concept) |
@@ -74,7 +75,7 @@ Every day I pick **one real-world problem** people around me are actually facing
 | 🏠 **Raahish** | Verified rental finder with fair-rent benchmarks and scam-spotter | [Open demo](https://abbasmomand98-jpg.github.io/raahish-verified-rentals/) | [Behance](https://www.behance.net/gallery/257022777/Raahish-Verified-Rental-Finder-%28UX-Concept%29) |
 | 🛒 **Bachat** | Grocery price tracker — never overpay again | [Open demo](https://abbasmomand98-jpg.github.io/bachat-grocery-price-tracker/) | [Behance](https://www.behance.net/gallery/256972813/Bachat-Never-Overpay-for-Groceries-%28UX-Concept%29) |
 | 💼 **Rozgar** | Job finder built for Pakistan's youth | [Open demo](https://abbasmomand98-jpg.github.io/rozgar-job-finder/) | [Behance](https://www.behance.net/gallery/256937351/Rozgar-Job-Finder-for-Pakistan-(UX-Concept)) |
-| 🚑 **Madad** | Emergency SOS & ambulance finder | [Open demo](https://abbasmomand98-jpg.github.io/madad-emergency-sos/) | [Behance](https://www.behance.net/gallery/256904355/Madad-Emergency-SOS-Ambulance-Finder-%28UX-Concept%29) |
+| 🚑 **Madad** | Emergency SOS & ambulance finder | [Open demo](https://abbasmomand98-jpg.github.io/madad-emergency-sos/) | [Behance](https://www.behance.net/gallery/256904355/Madad-Emergency-SOS-Ambulance-Finder-(UX-Concept)) |
 
 ### 📚 Learn from my code
 
@@ -103,5 +104,6 @@ Every repo is written to be **learned from, not just looked at** — clean reada
 ### 📫 Let's work together
 
 I'm **available for new projects** — product design, landing pages, and full design-to-code builds.
+
 
 📧 **abbasmomand98@gmail.com** · 💼 [LinkedIn](https://www.linkedin.com/in/abbas-momand-935043444) · 🎨 [Behance](https://www.behance.net/abbasmomand) · 🖼️ [Figma Community](https://www.figma.com/@abbasmomand)
